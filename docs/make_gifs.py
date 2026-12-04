@@ -660,6 +660,49 @@ def team_workflow():
     save(frames, "team_workflow.gif", 90, hold=1500)
 
 
+
+
+def architecture():  # noqa: F811
+    """Simplified architecture: no Telegram / Azure security / DevOps; AI-IPS reads the sources directly."""
+    X, Y, BW, BH = [20, 270, 520, 770], [100, 275, 440], 170, 85
+    P = {"src": (X[0], Y[0]), "kafka": (X[1], Y[0]), "spark": (X[2], Y[0]), "adls": (X[3], Y[0]),
+         "ai": (X[0], Y[1]), "ch": (X[1], Y[1]), "gr": (X[2], Y[1]), "dbt": (X[1], Y[2])}
+    mid = BH / 2
+    paths = [
+        ([(X[0] + BW, Y[0] + mid), (X[1], Y[0] + mid)], BLUE),
+        ([(X[1] + BW, Y[0] + mid), (X[2], Y[0] + mid)], BLUE),
+        ([(X[2] + BW, Y[0] + mid), (X[3], Y[0] + mid)], BLUE),
+        ([(X[1] + 85, Y[0] + BH), (X[1] + 85, Y[1])], BLUE),
+        ([(X[1] + BW, Y[1] + mid), (X[2], Y[1] + mid)], GREEN),
+        ([(X[1] + 85, Y[1] + BH), (X[1] + 85, Y[2])], GREY),
+        ([(X[0] + 85, Y[0] + BH), (X[0] + 85, Y[1])], ORANGE),   # sources -> AI-IPS (direct)
+    ]
+    N = 48
+    frames = []
+    for f in range(N):
+        img, d = new()
+        title(d, "End-to-end data flow",
+              "Sources -> Kafka -> Spark -> Delta (ADLS) / ClickHouse -> Grafana.  The AI-IPS model reads the sources directly.")
+        for pts, c in paths:
+            arrow(d, pts[0], pts[1], (205, 205, 205), 4)
+        kw = dict(tf=15, sf=11)
+        box(d, *P["src"], BW, BH, "1. Sources", "CIC-IDS2017 replay\nFortiGate simulator", C_BLUE, **kw)
+        box(d, *P["kafka"], BW, BH, "2. Kafka", "netflow | fw_logs\nsilver_events | alerts", C_GREEN, **kw)
+        box(d, *P["spark"], BW, BH, "3. Spark Streaming", "Bronze / Silver\n+ detection rules", C_YEL, **kw)
+        box(d, *P["adls"], BW, BH, "4. ADLS + Delta", "Bronze + Silver\n(Azure)", C_ORG, **kw)
+        box(d, *P["ch"], BW, BH, "5. ClickHouse", "silver_events + alerts", C_PUR, **kw)
+        box(d, *P["dbt"], BW, BH, "6. dbt", "Gold models + tests", C_BLUE, **kw)
+        box(d, *P["gr"], BW, BH, "7. Grafana", "dashboards", C_GREEN, **kw)
+        box(d, *P["ai"], BW, BH, "8. AI-IPS model", "XGBoost + IForest", C_ORG, glow=True, **kw)
+        d.text((X[0] + 100, Y[0] + BH + 35), "raw flows", font=F(12, True), fill=ORANGE)
+        for i, (pts, c) in enumerate(paths):
+            for k in range(2):
+                u = ((f / N) + k * 0.5 + i * 0.13) % 1
+                dot(d, along(pts, u), 7, c)
+        frames.append(img)
+    save(frames, "architecture.gif", 80)
+
+
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
     architecture(); kafka_topics(); spark_flow(); replay_rebase(); detection(); ml_pipeline()
