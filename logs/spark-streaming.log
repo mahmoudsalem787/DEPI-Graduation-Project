@@ -1,0 +1,1416 @@
+26/12/04 10:00:57 WARN Utils: Your hostname, Hassan resolves to a loopback address: 127.0.1.1; using 10.255.255.254 instead (on interface lo)
+26/12/04 10:00:57 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+:: loading settings :: url = jar:file:/mnt/c/Users/Hasan/Downloads/netobs-project/netobs-project/.venv-linux/lib/python3.14/site-packages/pyspark/jars/ivy-2.5.1.jar!/org/apache/ivy/core/settings/ivysettings.xml
+Ivy Default Cache set to: /home/al-hassan/.ivy2/cache
+The jars for the packages stored in: /home/al-hassan/.ivy2/jars
+io.delta#delta-spark_2.12 added as a dependency
+org.apache.spark#spark-sql-kafka-0-10_2.12 added as a dependency
+org.apache.hadoop#hadoop-azure added as a dependency
+:: resolving dependencies :: org.apache.spark#spark-submit-parent-a69657e2-284c-4f5a-a6c0-f874fb9111c7;1.0
+	confs: [default]
+	found io.delta#delta-spark_2.12;3.2.0 in central
+	found io.delta#delta-storage;3.2.0 in central
+	found org.antlr#antlr4-runtime;4.9.3 in central
+	found org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.1 in central
+	found org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.1 in central
+	found org.apache.kafka#kafka-clients;3.4.1 in central
+	found org.lz4#lz4-java;1.8.0 in central
+	found org.xerial.snappy#snappy-java;1.1.10.3 in central
+	found org.slf4j#slf4j-api;2.0.7 in central
+	found org.apache.hadoop#hadoop-client-runtime;3.3.4 in central
+	found org.apache.hadoop#hadoop-client-api;3.3.4 in central
+	found commons-logging#commons-logging;1.1.3 in central
+	found com.google.code.findbugs#jsr305;3.0.0 in central
+	found org.apache.commons#commons-pool2;2.11.1 in central
+	found org.apache.hadoop#hadoop-azure;3.3.4 in central
+	found org.apache.httpcomponents#httpclient;4.5.13 in central
+	found org.apache.httpcomponents#httpcore;4.4.13 in central
+	found commons-codec#commons-codec;1.15 in central
+	found com.microsoft.azure#azure-storage;7.0.1 in central
+	found com.fasterxml.jackson.core#jackson-core;2.12.7 in central
+	found com.microsoft.azure#azure-keyvault-core;1.0.0 in central
+	found com.google.guava#guava;27.0-jre in central
+	found com.google.guava#failureaccess;1.0 in central
+	found com.google.guava#listenablefuture;9999.0-empty-to-avoid-conflict-with-guava in central
+	found com.google.code.findbugs#jsr305;3.0.2 in central
+	found org.checkerframework#checker-qual;2.5.2 in central
+	found com.google.errorprone#error_prone_annotations;2.2.0 in central
+	found com.google.j2objc#j2objc-annotations;1.1 in central
+	found org.codehaus.mojo#animal-sniffer-annotations;1.17 in central
+	found org.apache.hadoop.thirdparty#hadoop-shaded-guava;1.1.1 in central
+	found org.eclipse.jetty#jetty-util-ajax;9.4.43.v20210629 in central
+	found org.eclipse.jetty#jetty-util;9.4.43.v20210629 in central
+	found org.codehaus.jackson#jackson-mapper-asl;1.9.13 in central
+	found org.codehaus.jackson#jackson-core-asl;1.9.13 in central
+	found org.wildfly.openssl#wildfly-openssl;1.0.7.Final in central
+:: resolution report :: resolve 1499ms :: artifacts dl 38ms
+	:: modules in use:
+	com.fasterxml.jackson.core#jackson-core;2.12.7 from central in [default]
+	com.google.code.findbugs#jsr305;3.0.2 from central in [default]
+	com.google.errorprone#error_prone_annotations;2.2.0 from central in [default]
+	com.google.guava#failureaccess;1.0 from central in [default]
+	com.google.guava#guava;27.0-jre from central in [default]
+	com.google.guava#listenablefuture;9999.0-empty-to-avoid-conflict-with-guava from central in [default]
+	com.google.j2objc#j2objc-annotations;1.1 from central in [default]
+	com.microsoft.azure#azure-keyvault-core;1.0.0 from central in [default]
+	com.microsoft.azure#azure-storage;7.0.1 from central in [default]
+	commons-codec#commons-codec;1.15 from central in [default]
+	commons-logging#commons-logging;1.1.3 from central in [default]
+	io.delta#delta-spark_2.12;3.2.0 from central in [default]
+	io.delta#delta-storage;3.2.0 from central in [default]
+	org.antlr#antlr4-runtime;4.9.3 from central in [default]
+	org.apache.commons#commons-pool2;2.11.1 from central in [default]
+	org.apache.hadoop#hadoop-azure;3.3.4 from central in [default]
+	org.apache.hadoop#hadoop-client-api;3.3.4 from central in [default]
+	org.apache.hadoop#hadoop-client-runtime;3.3.4 from central in [default]
+	org.apache.hadoop.thirdparty#hadoop-shaded-guava;1.1.1 from central in [default]
+	org.apache.httpcomponents#httpclient;4.5.13 from central in [default]
+	org.apache.httpcomponents#httpcore;4.4.13 from central in [default]
+	org.apache.kafka#kafka-clients;3.4.1 from central in [default]
+	org.apache.spark#spark-sql-kafka-0-10_2.12;3.5.1 from central in [default]
+	org.apache.spark#spark-token-provider-kafka-0-10_2.12;3.5.1 from central in [default]
+	org.checkerframework#checker-qual;2.5.2 from central in [default]
+	org.codehaus.jackson#jackson-core-asl;1.9.13 from central in [default]
+	org.codehaus.jackson#jackson-mapper-asl;1.9.13 from central in [default]
+	org.codehaus.mojo#animal-sniffer-annotations;1.17 from central in [default]
+	org.eclipse.jetty#jetty-util;9.4.43.v20210629 from central in [default]
+	org.eclipse.jetty#jetty-util-ajax;9.4.43.v20210629 from central in [default]
+	org.lz4#lz4-java;1.8.0 from central in [default]
+	org.slf4j#slf4j-api;2.0.7 from central in [default]
+	org.wildfly.openssl#wildfly-openssl;1.0.7.Final from central in [default]
+	org.xerial.snappy#snappy-java;1.1.10.3 from central in [default]
+	:: evicted modules:
+	com.google.code.findbugs#jsr305;3.0.0 by [com.google.code.findbugs#jsr305;3.0.2] in [default]
+	org.slf4j#slf4j-api;1.7.36 by [org.slf4j#slf4j-api;2.0.7] in [default]
+	---------------------------------------------------------------------
+	|                  |            modules            ||   artifacts   |
+	|       conf       | number| search|dwnlded|evicted|| number|dwnlded|
+	---------------------------------------------------------------------
+	|      default     |   36  |   0   |   0   |   2   ||   34  |   0   |
+	---------------------------------------------------------------------
+:: retrieving :: org.apache.spark#spark-submit-parent-a69657e2-284c-4f5a-a6c0-f874fb9111c7
+	confs: [default]
+	0 artifacts copied, 34 already retrieved (0kB/43ms)
+26/12/04 10:01:00 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+[spark] lake mode = azure  jobs = ['bronze', 'silver', 'detect']  maxOffsetsPerTrigger = 2000
+26/12/04 10:01:22 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+26/12/04 10:01:24 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+26/12/04 10:01:25 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+26/12/04 10:01:25 WARN SparkStringUtils: Truncated the string representation of a plan since it was too large. This behavior can be adjusted by setting 'spark.sql.debug.maxToStringFields'.
+26/12/04 10:01:25 WARN AdminClientConfig: These configurations '[key.deserializer, value.deserializer, enable.auto.commit, max.poll.records, auto.offset.reset]' were supplied but are not used yet.
+26/12/04 10:01:26 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+26/12/04 10:01:26 WARN KafkaOffsetReaderAdmin: Found incorrect offsets in some partitions (partition, previous offset, fetched offset): ArrayBuffer((fw_logs-0,6365,0), (netflow-2,100321,0), (fw_logs-2,6318,0), (netflow-1,96667,0), (netflow-0,97410,0), (fw_logs-1,6419,0))
+26/12/04 10:01:26 WARN KafkaOffsetReaderAdmin: Retrying to fetch latest offsets because of incorrect offsets
+26/12/04 10:01:26 WARN AdminClientConfig: These configurations '[key.deserializer, value.deserializer, enable.auto.commit, max.poll.records, auto.offset.reset]' were supplied but are not used yet.
+26/12/04 10:01:26 WARN KafkaOffsetReaderAdmin: Found incorrect offsets in some partitions (partition, previous offset, fetched offset): ArrayBuffer((silver_events-1,106528,0), (silver_events-0,102488,0), (silver_events-2,104466,0))
+26/12/04 10:01:26 WARN KafkaOffsetReaderAdmin: Retrying to fetch latest offsets because of incorrect offsets
+26/12/04 10:01:27 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+26/12/04 10:01:27 WARN KafkaOffsetReaderAdmin: Found incorrect offsets in some partitions (partition, previous offset, fetched offset): ArrayBuffer((fw_logs-0,6365,0), (netflow-2,100321,0), (fw_logs-2,6318,0), (netflow-1,96667,0), (netflow-0,97410,0), (fw_logs-1,6419,0))
+26/12/04 10:01:27 WARN KafkaOffsetReaderAdmin: Retrying to fetch latest offsets because of incorrect offsets
+26/12/04 10:01:27 WARN KafkaOffsetReaderAdmin: Found incorrect offsets in some partitions (partition, previous offset, fetched offset): ArrayBuffer((silver_events-1,106528,0), (silver_events-0,102488,0), (silver_events-2,104466,0))
+26/12/04 10:01:27 WARN KafkaOffsetReaderAdmin: Retrying to fetch latest offsets because of incorrect offsets
+26/12/04 10:01:27 WARN AdminClientConfig: These configurations '[key.deserializer, value.deserializer, enable.auto.commit, max.poll.records, auto.offset.reset]' were supplied but are not used yet.
+26/12/04 10:01:27 WARN KafkaOffsetReaderAdmin: Found incorrect offsets in some partitions (partition, previous offset, fetched offset): ArrayBuffer((silver_events-1,106528,0), (silver_events-0,102488,0), (silver_events-2,104466,0))
+26/12/04 10:01:27 WARN KafkaOffsetReaderAdmin: Retrying to fetch latest offsets because of incorrect offsets
+26/12/04 10:01:28 WARN KafkaOffsetReaderAdmin: Found incorrect offsets in some partitions (partition, previous offset, fetched offset): ArrayBuffer((fw_logs-0,6365,0), (netflow-2,100321,0), (fw_logs-2,6318,0), (netflow-1,96667,0), (netflow-0,97410,0), (fw_logs-1,6419,0))
+26/12/04 10:01:28 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+26/12/04 10:01:28 WARN KafkaOffsetReaderAdmin: Found incorrect offsets in some partitions (partition, previous offset, fetched offset): ArrayBuffer((silver_events-1,106528,0), (silver_events-0,102488,0), (silver_events-2,104466,0))
+26/12/04 10:01:28 WARN KafkaOffsetReaderAdmin: Found incorrect offsets in some partitions (partition, previous offset, fetched offset): ArrayBuffer((silver_events-1,106528,0), (silver_events-0,102488,0), (silver_events-2,104466,0))
+26/12/04 10:01:28 WARN KafkaOffsetReaderAdmin: Retrying to fetch latest offsets because of incorrect offsets
+26/12/04 10:01:28 WARN AdminClientConfig: These configurations '[key.deserializer, value.deserializer, enable.auto.commit, max.poll.records, auto.offset.reset]' were supplied but are not used yet.
+26/12/04 10:01:29 WARN KafkaOffsetReaderAdmin: Found incorrect offsets in some partitions (partition, previous offset, fetched offset): ArrayBuffer((silver_events-1,106528,0), (silver_events-0,102488,0), (silver_events-2,104466,0))
+26/12/04 10:01:29 WARN KafkaOffsetReaderAdmin: Retrying to fetch latest offsets because of incorrect offsets
+26/12/04 10:01:29 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+26/12/04 10:01:29 WARN KafkaOffsetReaderAdmin: Found incorrect offsets in some partitions (partition, previous offset, fetched offset): ArrayBuffer((silver_events-1,106528,0), (silver_events-0,102488,0), (silver_events-2,104466,0))
+26/12/04 10:01:30 WARN KafkaOffsetReaderAdmin: Found incorrect offsets in some partitions (partition, previous offset, fetched offset): ArrayBuffer((silver_events-1,106528,0), (silver_events-0,102488,0), (silver_events-2,104466,0))
+26/12/04 10:01:30 WARN KafkaOffsetReaderAdmin: Retrying to fetch latest offsets because of incorrect offsets
+26/12/04 10:01:30 WARN AdminClientConfig: These configurations '[key.deserializer, value.deserializer, enable.auto.commit, max.poll.records, auto.offset.reset]' were supplied but are not used yet.
+26/12/04 10:01:30 WARN KafkaMicroBatchStream: Partition silver_events-1's offset was changed from 106528 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:30 WARN KafkaMicroBatchStream: Partition silver_events-0's offset was changed from 102488 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:30 WARN KafkaOffsetReaderAdmin: Found incorrect offsets in some partitions (partition, previous offset, fetched offset): ArrayBuffer((silver_events-1,106528,0), (silver_events-0,102488,0), (silver_events-2,104466,0))
+26/12/04 10:01:30 WARN KafkaMicroBatchStream: Partition silver_events-2's offset was changed from 104466 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:30 WARN KafkaOffsetReaderAdmin: Retrying to fetch latest offsets because of incorrect offsets
+26/12/04 10:01:30 WARN KafkaMicroBatchStream: Partition silver_events-1's offset was changed from 106528 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:30 WARN KafkaMicroBatchStream: Partition silver_events-0's offset was changed from 102488 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:30 WARN KafkaMicroBatchStream: Partition silver_events-2's offset was changed from 104466 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:30 WARN KafkaMicroBatchStream: Partition silver_events-1's offset was changed from 106528 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:30 WARN KafkaMicroBatchStream: Partition silver_events-0's offset was changed from 102488 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:30 WARN KafkaMicroBatchStream: Partition silver_events-2's offset was changed from 104466 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:30 WARN KafkaMicroBatchStream: Partition fw_logs-0's offset was changed from 6365 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:30 WARN KafkaMicroBatchStream: Partition silver_events-1's offset was changed from 106528 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:30 WARN KafkaMicroBatchStream: Partition netflow-2's offset was changed from 100321 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:30 WARN KafkaMicroBatchStream: Partition fw_logs-2's offset was changed from 6318 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:30 WARN KafkaMicroBatchStream: Partition netflow-1's offset was changed from 96667 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:30 WARN KafkaMicroBatchStream: Partition netflow-0's offset was changed from 97410 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:30 WARN KafkaMicroBatchStream: Partition fw_logs-1's offset was changed from 6419 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:30 WARN KafkaMicroBatchStream: Partition silver_events-0's offset was changed from 102488 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:30 WARN KafkaMicroBatchStream: Partition silver_events-2's offset was changed from 104466 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:30 WARN KafkaMicroBatchStream: Partition fw_logs-0's offset was changed from 6365 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:30 WARN KafkaMicroBatchStream: Partition netflow-2's offset was changed from 100321 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:30 WARN KafkaMicroBatchStream: Partition fw_logs-2's offset was changed from 6318 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:30 WARN KafkaMicroBatchStream: Partition netflow-1's offset was changed from 96667 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:30 WARN KafkaMicroBatchStream: Partition netflow-0's offset was changed from 97410 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:30 WARN KafkaMicroBatchStream: Partition fw_logs-1's offset was changed from 6419 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:30 WARN KafkaMicroBatchStream: Partition fw_logs-0's offset was changed from 6365 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:30 WARN KafkaMicroBatchStream: Partition netflow-2's offset was changed from 100321 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:30 WARN KafkaMicroBatchStream: Partition fw_logs-2's offset was changed from 6318 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:30 WARN KafkaMicroBatchStream: Partition netflow-1's offset was changed from 96667 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:30 WARN KafkaMicroBatchStream: Partition netflow-0's offset was changed from 97410 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:30 WARN KafkaMicroBatchStream: Partition fw_logs-1's offset was changed from 6419 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:30 WARN KafkaMicroBatchStream: Partition fw_logs-0's offset was changed from 6365 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:30 WARN KafkaMicroBatchStream: Partition netflow-2's offset was changed from 100321 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:30 WARN KafkaMicroBatchStream: Partition fw_logs-2's offset was changed from 6318 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:30 WARN KafkaMicroBatchStream: Partition netflow-1's offset was changed from 96667 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:30 WARN KafkaMicroBatchStream: Partition netflow-0's offset was changed from 97410 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:30 WARN KafkaMicroBatchStream: Partition fw_logs-1's offset was changed from 6419 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:30 WARN KafkaMicroBatchStream: Partition silver_events-1's offset was changed from 106528 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:30 WARN KafkaMicroBatchStream: Partition silver_events-0's offset was changed from 102488 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:30 WARN KafkaMicroBatchStream: Partition silver_events-2's offset was changed from 104466 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:30 WARN KafkaMicroBatchStream: Partition silver_events-1's offset was changed from 106528 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:30 WARN KafkaMicroBatchStream: Partition silver_events-0's offset was changed from 102488 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:30 WARN KafkaMicroBatchStream: Partition silver_events-2's offset was changed from 104466 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN KafkaMicroBatchStream: Partition fw_logs-0's offset was changed from 6365 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN KafkaMicroBatchStream: Partition netflow-2's offset was changed from 100321 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN KafkaMicroBatchStream: Partition fw_logs-2's offset was changed from 6318 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN KafkaMicroBatchStream: Partition netflow-1's offset was changed from 96667 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN KafkaMicroBatchStream: Partition netflow-0's offset was changed from 97410 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN KafkaMicroBatchStream: Partition fw_logs-1's offset was changed from 6419 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN KafkaMicroBatchStream: Partition fw_logs-0's offset was changed from 6365 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN KafkaMicroBatchStream: Partition netflow-2's offset was changed from 100321 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN KafkaMicroBatchStream: Partition fw_logs-2's offset was changed from 6318 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN KafkaMicroBatchStream: Partition netflow-1's offset was changed from 96667 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN KafkaMicroBatchStream: Partition netflow-0's offset was changed from 97410 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN KafkaMicroBatchStream: Partition fw_logs-1's offset was changed from 6419 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN KafkaMicroBatchStream: Partition fw_logs-0's offset was changed from 6365 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN KafkaMicroBatchStream: Partition netflow-2's offset was changed from 100321 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN KafkaOffsetReaderAdmin: Found incorrect offsets in some partitions (partition, previous offset, fetched offset): ArrayBuffer((silver_events-1,106528,0), (silver_events-0,102488,0), (silver_events-2,104466,0))
+26/12/04 10:01:31 WARN KafkaMicroBatchStream: Partition fw_logs-2's offset was changed from 6318 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN KafkaMicroBatchStream: Partition netflow-1's offset was changed from 96667 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN KafkaMicroBatchStream: Partition netflow-0's offset was changed from 97410 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN KafkaMicroBatchStream: Partition fw_logs-1's offset was changed from 6419 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN KafkaMicroBatchStream: Partition fw_logs-0's offset was changed from 6365 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN KafkaMicroBatchStream: Partition netflow-2's offset was changed from 100321 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN KafkaMicroBatchStream: Partition fw_logs-2's offset was changed from 6318 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN KafkaMicroBatchStream: Partition netflow-1's offset was changed from 96667 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN KafkaMicroBatchStream: Partition netflow-0's offset was changed from 97410 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN KafkaMicroBatchStream: Partition fw_logs-1's offset was changed from 6419 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN AdminClientConfig: These configurations '[key.deserializer, value.deserializer, enable.auto.commit, max.poll.records, auto.offset.reset]' were supplied but are not used yet.
+26/12/04 10:01:31 WARN KafkaMicroBatchStream: Partition silver_events-1's offset was changed from 106528 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN KafkaMicroBatchStream: Partition silver_events-0's offset was changed from 102488 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN KafkaMicroBatchStream: Partition silver_events-2's offset was changed from 104466 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN KafkaOffsetReaderAdmin: Found incorrect offsets in some partitions (partition, previous offset, fetched offset): ArrayBuffer((silver_events-1,106528,0), (silver_events-0,102488,0), (silver_events-2,104466,0))
+26/12/04 10:01:31 WARN KafkaMicroBatchStream: Partition silver_events-1's offset was changed from 106528 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN KafkaOffsetReaderAdmin: Retrying to fetch latest offsets because of incorrect offsets
+26/12/04 10:01:31 WARN KafkaMicroBatchStream: Partition silver_events-0's offset was changed from 102488 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN KafkaMicroBatchStream: Partition silver_events-2's offset was changed from 104466 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN KafkaMicroBatchStream: Partition silver_events-1's offset was changed from 106528 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN KafkaMicroBatchStream: Partition silver_events-0's offset was changed from 102488 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN KafkaMicroBatchStream: Partition silver_events-2's offset was changed from 104466 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN KafkaMicroBatchStream: Partition silver_events-1's offset was changed from 106528 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN KafkaMicroBatchStream: Partition silver_events-0's offset was changed from 102488 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN KafkaMicroBatchStream: Partition silver_events-2's offset was changed from 104466 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN KafkaOffsetReaderAdmin: Found incorrect offsets in some partitions (partition, previous offset, fetched offset): ArrayBuffer((silver_events-1,106528,0), (silver_events-0,102488,0), (silver_events-2,104466,0))
+26/12/04 10:01:31 WARN KafkaOffsetReaderAdmin: Retrying to fetch latest offsets because of incorrect offsets
+26/12/04 10:01:31 WARN KafkaMicroBatchStream: Partition silver_events-1's offset was changed from 106528 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN KafkaMicroBatchStream: Partition silver_events-0's offset was changed from 102488 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN KafkaMicroBatchStream: Partition silver_events-2's offset was changed from 104466 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN KafkaMicroBatchStream: Partition silver_events-1's offset was changed from 106528 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN KafkaMicroBatchStream: Partition silver_events-0's offset was changed from 102488 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN KafkaMicroBatchStream: Partition silver_events-2's offset was changed from 104466 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:31 WARN HDFSBackedStateStoreProvider: The state for version 878 doesn't exist in loadedMaps. Reading snapshot file and delta files if needed...Note that this is normal for the first batch of starting query.
+26/12/04 10:01:32 WARN HDFSBackedStateStoreProvider: The state for version 878 doesn't exist in loadedMaps. Reading snapshot file and delta files if needed...Note that this is normal for the first batch of starting query.
+26/12/04 10:01:32 WARN KafkaOffsetReaderAdmin: Found incorrect offsets in some partitions (partition, previous offset, fetched offset): ArrayBuffer((silver_events-1,106528,0), (silver_events-0,102488,0), (silver_events-2,104466,0))
+26/12/04 10:01:32 WARN KafkaOffsetReaderAdmin: Retrying to fetch latest offsets because of incorrect offsets
+26/12/04 10:01:32 WARN HDFSBackedStateStoreProvider: The state for version 878 doesn't exist in loadedMaps. Reading snapshot file and delta files if needed...Note that this is normal for the first batch of starting query.
+26/12/04 10:01:32 WARN KafkaOffsetReaderAdmin: Found incorrect offsets in some partitions (partition, previous offset, fetched offset): ArrayBuffer((silver_events-1,106528,0), (silver_events-0,102488,0), (silver_events-2,104466,0))
+26/12/04 10:01:32 WARN KafkaMicroBatchStream: Partition silver_events-1's offset was changed from 106528 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:32 WARN KafkaMicroBatchStream: Partition silver_events-0's offset was changed from 102488 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:32 WARN KafkaMicroBatchStream: Partition silver_events-2's offset was changed from 104466 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:32 WARN KafkaMicroBatchStream: Partition silver_events-1's offset was changed from 106528 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:32 WARN KafkaMicroBatchStream: Partition silver_events-0's offset was changed from 102488 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:32 WARN KafkaMicroBatchStream: Partition silver_events-2's offset was changed from 104466 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:32 WARN KafkaMicroBatchStream: Partition silver_events-1's offset was changed from 106528 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:32 WARN KafkaMicroBatchStream: Partition silver_events-0's offset was changed from 102488 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:32 WARN KafkaMicroBatchStream: Partition silver_events-2's offset was changed from 104466 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:32 WARN KafkaMicroBatchStream: Partition silver_events-1's offset was changed from 106528 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:32 WARN KafkaMicroBatchStream: Partition silver_events-0's offset was changed from 102488 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:32 WARN KafkaMicroBatchStream: Partition silver_events-2's offset was changed from 104466 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:32 WARN KafkaMicroBatchStream: Partition silver_events-1's offset was changed from 106528 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:32 WARN KafkaMicroBatchStream: Partition silver_events-0's offset was changed from 102488 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:32 WARN KafkaMicroBatchStream: Partition silver_events-2's offset was changed from 104466 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:32 WARN KafkaMicroBatchStream: Partition silver_events-1's offset was changed from 106528 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:32 WARN KafkaMicroBatchStream: Partition silver_events-0's offset was changed from 102488 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:32 WARN KafkaMicroBatchStream: Partition silver_events-2's offset was changed from 104466 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:33 WARN KafkaOffsetReaderAdmin: Found incorrect offsets in some partitions (partition, previous offset, fetched offset): ArrayBuffer((silver_events-1,106528,0), (silver_events-0,102488,0), (silver_events-2,104466,0))
+26/12/04 10:01:33 WARN HDFSBackedStateStoreProvider: The state for version 878 doesn't exist in loadedMaps. Reading snapshot file and delta files if needed...Note that this is normal for the first batch of starting query.
+26/12/04 10:01:34 WARN KafkaMicroBatchStream: Partition silver_events-1's offset was changed from 106528 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:34 WARN KafkaMicroBatchStream: Partition silver_events-0's offset was changed from 102488 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:34 WARN KafkaMicroBatchStream: Partition silver_events-2's offset was changed from 104466 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:34 WARN KafkaMicroBatchStream: Partition silver_events-1's offset was changed from 106528 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:34 WARN KafkaMicroBatchStream: Partition silver_events-0's offset was changed from 102488 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:34 WARN KafkaMicroBatchStream: Partition silver_events-2's offset was changed from 104466 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:34 WARN KafkaMicroBatchStream: Partition silver_events-1's offset was changed from 106528 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:34 WARN KafkaMicroBatchStream: Partition silver_events-0's offset was changed from 102488 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:34 WARN KafkaMicroBatchStream: Partition silver_events-2's offset was changed from 104466 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:34 WARN KafkaMicroBatchStream: Partition silver_events-1's offset was changed from 106528 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:34 WARN KafkaMicroBatchStream: Partition silver_events-0's offset was changed from 102488 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:34 WARN KafkaMicroBatchStream: Partition silver_events-2's offset was changed from 104466 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:34 WARN KafkaMicroBatchStream: Partition silver_events-1's offset was changed from 106528 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:34 WARN KafkaMicroBatchStream: Partition silver_events-0's offset was changed from 102488 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:34 WARN KafkaMicroBatchStream: Partition silver_events-2's offset was changed from 104466 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:34 WARN KafkaMicroBatchStream: Partition silver_events-1's offset was changed from 106528 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:34 WARN KafkaMicroBatchStream: Partition silver_events-0's offset was changed from 102488 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:34 WARN KafkaMicroBatchStream: Partition silver_events-2's offset was changed from 104466 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:34 WARN HDFSBackedStateStoreProvider: The state for version 1360 doesn't exist in loadedMaps. Reading snapshot file and delta files if needed...Note that this is normal for the first batch of starting query.
+26/12/04 10:01:35 WARN KafkaMicroBatchStream: Partition silver_events-1's offset was changed from 106528 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:35 WARN KafkaMicroBatchStream: Partition silver_events-0's offset was changed from 102488 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:35 WARN KafkaMicroBatchStream: Partition silver_events-2's offset was changed from 104466 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:35 WARN KafkaMicroBatchStream: Partition silver_events-1's offset was changed from 106528 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:35 WARN KafkaMicroBatchStream: Partition silver_events-0's offset was changed from 102488 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:35 WARN KafkaMicroBatchStream: Partition silver_events-2's offset was changed from 104466 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:35 WARN KafkaMicroBatchStream: Partition silver_events-1's offset was changed from 106528 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:35 WARN KafkaMicroBatchStream: Partition silver_events-0's offset was changed from 102488 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:35 WARN KafkaMicroBatchStream: Partition silver_events-2's offset was changed from 104466 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:35 WARN KafkaMicroBatchStream: Partition silver_events-1's offset was changed from 106528 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:35 WARN KafkaMicroBatchStream: Partition silver_events-0's offset was changed from 102488 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:35 WARN KafkaMicroBatchStream: Partition silver_events-2's offset was changed from 104466 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:35 WARN KafkaMicroBatchStream: Partition silver_events-1's offset was changed from 106528 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:35 WARN KafkaMicroBatchStream: Partition silver_events-0's offset was changed from 102488 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:35 WARN KafkaMicroBatchStream: Partition silver_events-2's offset was changed from 104466 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:35 WARN KafkaMicroBatchStream: Partition silver_events-1's offset was changed from 106528 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:35 WARN KafkaMicroBatchStream: Partition silver_events-0's offset was changed from 102488 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:35 WARN KafkaMicroBatchStream: Partition silver_events-2's offset was changed from 104466 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:35 WARN HDFSBackedStateStoreProvider: The state for version 1360 doesn't exist in loadedMaps. Reading snapshot file and delta files if needed...Note that this is normal for the first batch of starting query.
+26/12/04 10:01:35 WARN HDFSBackedStateStoreProvider: The state for version 1360 doesn't exist in loadedMaps. Reading snapshot file and delta files if needed...Note that this is normal for the first batch of starting query.
+26/12/04 10:01:36 WARN HDFSBackedStateStoreProvider: The state for version 1360 doesn't exist in loadedMaps. Reading snapshot file and delta files if needed...Note that this is normal for the first batch of starting query.
+26/12/04 10:01:36 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 10000 milliseconds, but spent 10882 milliseconds
+26/12/04 10:01:38 WARN HDFSBackedStateStoreProvider: The state for version 1358 doesn't exist in loadedMaps. Reading snapshot file and delta files if needed...Note that this is normal for the first batch of starting query.
+26/12/04 10:01:38 WARN HDFSBackedStateStoreProvider: The state for version 1358 doesn't exist in loadedMaps. Reading snapshot file and delta files if needed...Note that this is normal for the first batch of starting query.
+26/12/04 10:01:38 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 10000 milliseconds, but spent 11650 milliseconds
+26/12/04 10:01:38 WARN HDFSBackedStateStoreProvider: The state for version 1358 doesn't exist in loadedMaps. Reading snapshot file and delta files if needed...Note that this is normal for the first batch of starting query.
+26/12/04 10:01:39 WARN HDFSBackedStateStoreProvider: The state for version 1358 doesn't exist in loadedMaps. Reading snapshot file and delta files if needed...Note that this is normal for the first batch of starting query.
+26/12/04 10:01:40 WARN KafkaDataConsumer: Cannot fetch offset 143 (GroupId: spark-kafka-source-4cdc8c66-f6f0-4d8c-95e6-0ffe3fc75f29--861769986-executor, TopicPartition: fw_logs-2). 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+org.apache.kafka.clients.consumer.OffsetOutOfRangeException: Fetch position FetchPosition{offset=143, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null)], epoch=0}} is out of range for partition fw_logs-2
+	at org.apache.kafka.clients.consumer.internals.Fetcher.handleOffsetOutOfRange(Fetcher.java:1408)
+	at org.apache.kafka.clients.consumer.internals.Fetcher.initializeCompletedFetch(Fetcher.java:1360)
+	at org.apache.kafka.clients.consumer.internals.Fetcher.collectFetch(Fetcher.java:659)
+	at org.apache.kafka.clients.consumer.KafkaConsumer.pollForFetches(KafkaConsumer.java:1314)
+	at org.apache.kafka.clients.consumer.KafkaConsumer.poll(KafkaConsumer.java:1243)
+	at org.apache.kafka.clients.consumer.KafkaConsumer.poll(KafkaConsumer.java:1216)
+	at org.apache.spark.sql.kafka010.consumer.InternalKafkaConsumer.fetch(KafkaDataConsumer.scala:78)
+	at org.apache.spark.sql.kafka010.consumer.KafkaDataConsumer.$anonfun$fetchData$1(KafkaDataConsumer.scala:579)
+	at org.apache.spark.sql.kafka010.consumer.KafkaDataConsumer.timeNanos(KafkaDataConsumer.scala:666)
+	at org.apache.spark.sql.kafka010.consumer.KafkaDataConsumer.fetchData(KafkaDataConsumer.scala:579)
+	at org.apache.spark.sql.kafka010.consumer.KafkaDataConsumer.fetchRecord(KafkaDataConsumer.scala:502)
+	at org.apache.spark.sql.kafka010.consumer.KafkaDataConsumer.$anonfun$get$1(KafkaDataConsumer.scala:323)
+	at org.apache.spark.util.UninterruptibleThread.runUninterruptibly(UninterruptibleThread.scala:77)
+	at org.apache.spark.sql.kafka010.consumer.KafkaDataConsumer.runUninterruptiblyIfPossible(KafkaDataConsumer.scala:656)
+	at org.apache.spark.sql.kafka010.consumer.KafkaDataConsumer.get(KafkaDataConsumer.scala:299)
+	at org.apache.spark.sql.kafka010.KafkaBatchPartitionReader.next(KafkaBatchPartitionReader.scala:79)
+	at org.apache.spark.sql.execution.datasources.v2.PartitionIterator.hasNext(DataSourceRDD.scala:120)
+	at org.apache.spark.sql.execution.datasources.v2.MetricsIterator.hasNext(DataSourceRDD.scala:158)
+	at org.apache.spark.sql.execution.datasources.v2.DataSourceRDD$$anon$1.$anonfun$hasNext$1(DataSourceRDD.scala:63)
+	at org.apache.spark.sql.execution.datasources.v2.DataSourceRDD$$anon$1.$anonfun$hasNext$1$adapted(DataSourceRDD.scala:63)
+	at scala.Option.exists(Option.scala:376)
+	at org.apache.spark.sql.execution.datasources.v2.DataSourceRDD$$anon$1.hasNext(DataSourceRDD.scala:63)
+	at org.apache.spark.sql.execution.datasources.v2.DataSourceRDD$$anon$1.advanceToNextIter(DataSourceRDD.scala:97)
+	at org.apache.spark.sql.execution.datasources.v2.DataSourceRDD$$anon$1.hasNext(DataSourceRDD.scala:63)
+	at org.apache.spark.InterruptibleIterator.hasNext(InterruptibleIterator.scala:37)
+	at scala.collection.Iterator$$anon$10.hasNext(Iterator.scala:460)
+	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage1.processNext(Unknown Source)
+	at org.apache.spark.sql.execution.BufferedRowIterator.hasNext(BufferedRowIterator.java:43)
+	at org.apache.spark.sql.execution.WholeStageCodegenEvaluatorFactory$WholeStageCodegenPartitionEvaluator$$anon$1.hasNext(WholeStageCodegenEvaluatorFactory.scala:43)
+	at scala.collection.Iterator$$anon$10.hasNext(Iterator.scala:460)
+	at org.apache.spark.sql.execution.UnsafeExternalRowSorter.sort(UnsafeExternalRowSorter.java:225)
+	at org.apache.spark.sql.execution.SortExec.$anonfun$doExecute$1(SortExec.scala:119)
+	at org.apache.spark.rdd.RDD.$anonfun$mapPartitionsInternal$2(RDD.scala:893)
+	at org.apache.spark.rdd.RDD.$anonfun$mapPartitionsInternal$2$adapted(RDD.scala:893)
+	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:52)
+	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+	at org.apache.spark.scheduler.ResultTask.runTask(ResultTask.scala:93)
+	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+	at org.apache.spark.scheduler.Task.run(Task.scala:141)
+	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:620)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:623)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+26/12/04 10:01:40 WARN KafkaDataConsumer: Cannot fetch offset 315 (GroupId: spark-kafka-source-4cdc8c66-f6f0-4d8c-95e6-0ffe3fc75f29--861769986-executor, TopicPartition: fw_logs-0). 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+org.apache.kafka.clients.consumer.OffsetOutOfRangeException: Fetch position FetchPosition{offset=315, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null)], epoch=0}} is out of range for partition fw_logs-0
+	at org.apache.kafka.clients.consumer.internals.Fetcher.handleOffsetOutOfRange(Fetcher.java:1408)
+	at org.apache.kafka.clients.consumer.internals.Fetcher.initializeCompletedFetch(Fetcher.java:1360)
+	at org.apache.kafka.clients.consumer.internals.Fetcher.collectFetch(Fetcher.java:659)
+	at org.apache.kafka.clients.consumer.KafkaConsumer.pollForFetches(KafkaConsumer.java:1314)
+	at org.apache.kafka.clients.consumer.KafkaConsumer.poll(KafkaConsumer.java:1243)
+	at org.apache.kafka.clients.consumer.KafkaConsumer.poll(KafkaConsumer.java:1216)
+	at org.apache.spark.sql.kafka010.consumer.InternalKafkaConsumer.fetch(KafkaDataConsumer.scala:78)
+	at org.apache.spark.sql.kafka010.consumer.KafkaDataConsumer.$anonfun$fetchData$1(KafkaDataConsumer.scala:579)
+	at org.apache.spark.sql.kafka010.consumer.KafkaDataConsumer.timeNanos(KafkaDataConsumer.scala:666)
+	at org.apache.spark.sql.kafka010.consumer.KafkaDataConsumer.fetchData(KafkaDataConsumer.scala:579)
+	at org.apache.spark.sql.kafka010.consumer.KafkaDataConsumer.fetchRecord(KafkaDataConsumer.scala:502)
+	at org.apache.spark.sql.kafka010.consumer.KafkaDataConsumer.$anonfun$get$1(KafkaDataConsumer.scala:323)
+	at org.apache.spark.util.UninterruptibleThread.runUninterruptibly(UninterruptibleThread.scala:77)
+	at org.apache.spark.sql.kafka010.consumer.KafkaDataConsumer.runUninterruptiblyIfPossible(KafkaDataConsumer.scala:656)
+	at org.apache.spark.sql.kafka010.consumer.KafkaDataConsumer.get(KafkaDataConsumer.scala:299)
+	at org.apache.spark.sql.kafka010.KafkaBatchPartitionReader.next(KafkaBatchPartitionReader.scala:79)
+	at org.apache.spark.sql.execution.datasources.v2.PartitionIterator.hasNext(DataSourceRDD.scala:120)
+	at org.apache.spark.sql.execution.datasources.v2.MetricsIterator.hasNext(DataSourceRDD.scala:158)
+	at org.apache.spark.sql.execution.datasources.v2.DataSourceRDD$$anon$1.$anonfun$hasNext$1(DataSourceRDD.scala:63)
+	at org.apache.spark.sql.execution.datasources.v2.DataSourceRDD$$anon$1.$anonfun$hasNext$1$adapted(DataSourceRDD.scala:63)
+	at scala.Option.exists(Option.scala:376)
+	at org.apache.spark.sql.execution.datasources.v2.DataSourceRDD$$anon$1.hasNext(DataSourceRDD.scala:63)
+	at org.apache.spark.sql.execution.datasources.v2.DataSourceRDD$$anon$1.advanceToNextIter(DataSourceRDD.scala:97)
+	at org.apache.spark.sql.execution.datasources.v2.DataSourceRDD$$anon$1.hasNext(DataSourceRDD.scala:63)
+	at org.apache.spark.InterruptibleIterator.hasNext(InterruptibleIterator.scala:37)
+	at scala.collection.Iterator$$anon$10.hasNext(Iterator.scala:460)
+	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage1.processNext(Unknown Source)
+	at org.apache.spark.sql.execution.BufferedRowIterator.hasNext(BufferedRowIterator.java:43)
+	at org.apache.spark.sql.execution.WholeStageCodegenEvaluatorFactory$WholeStageCodegenPartitionEvaluator$$anon$1.hasNext(WholeStageCodegenEvaluatorFactory.scala:43)
+	at scala.collection.Iterator$$anon$10.hasNext(Iterator.scala:460)
+	at org.apache.spark.sql.execution.UnsafeExternalRowSorter.sort(UnsafeExternalRowSorter.java:225)
+	at org.apache.spark.sql.execution.SortExec.$anonfun$doExecute$1(SortExec.scala:119)
+	at org.apache.spark.rdd.RDD.$anonfun$mapPartitionsInternal$2(RDD.scala:893)
+	at org.apache.spark.rdd.RDD.$anonfun$mapPartitionsInternal$2$adapted(RDD.scala:893)
+	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:52)
+	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+	at org.apache.spark.scheduler.ResultTask.runTask(ResultTask.scala:93)
+	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+	at org.apache.spark.scheduler.Task.run(Task.scala:141)
+	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:620)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:623)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+26/12/04 10:01:40 WARN KafkaDataConsumer: Some data may be lost. Recovering from the earliest offset: 0
+26/12/04 10:01:40 WARN KafkaDataConsumer: Some data may be lost. Recovering from the earliest offset: 0
+26/12/04 10:01:40 WARN KafkaDataConsumer: 
+The current available offset range is AvailableOffsetRange(0,0).
+ Offset 315 is out of range, and records in [315, 319) will be
+ skipped (GroupId: spark-kafka-source-4cdc8c66-f6f0-4d8c-95e6-0ffe3fc75f29--861769986-executor, TopicPartition: fw_logs-0). 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+        
+26/12/04 10:01:40 WARN KafkaDataConsumer: 
+The current available offset range is AvailableOffsetRange(0,0).
+ Offset 143 is out of range, and records in [143, 148) will be
+ skipped (GroupId: spark-kafka-source-4cdc8c66-f6f0-4d8c-95e6-0ffe3fc75f29--861769986-executor, TopicPartition: fw_logs-2). 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+        
+26/12/04 10:01:40 WARN KafkaDataConsumer: Cannot fetch offset 388 (GroupId: spark-kafka-source-4cdc8c66-f6f0-4d8c-95e6-0ffe3fc75f29--861769986-executor, TopicPartition: fw_logs-1). 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+org.apache.kafka.clients.consumer.OffsetOutOfRangeException: Fetch position FetchPosition{offset=388, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null)], epoch=0}} is out of range for partition fw_logs-1
+	at org.apache.kafka.clients.consumer.internals.Fetcher.handleOffsetOutOfRange(Fetcher.java:1408)
+	at org.apache.kafka.clients.consumer.internals.Fetcher.initializeCompletedFetch(Fetcher.java:1360)
+	at org.apache.kafka.clients.consumer.internals.Fetcher.collectFetch(Fetcher.java:659)
+	at org.apache.kafka.clients.consumer.KafkaConsumer.pollForFetches(KafkaConsumer.java:1314)
+	at org.apache.kafka.clients.consumer.KafkaConsumer.poll(KafkaConsumer.java:1243)
+	at org.apache.kafka.clients.consumer.KafkaConsumer.poll(KafkaConsumer.java:1216)
+	at org.apache.spark.sql.kafka010.consumer.InternalKafkaConsumer.fetch(KafkaDataConsumer.scala:78)
+	at org.apache.spark.sql.kafka010.consumer.KafkaDataConsumer.$anonfun$fetchData$1(KafkaDataConsumer.scala:579)
+	at org.apache.spark.sql.kafka010.consumer.KafkaDataConsumer.timeNanos(KafkaDataConsumer.scala:666)
+	at org.apache.spark.sql.kafka010.consumer.KafkaDataConsumer.fetchData(KafkaDataConsumer.scala:579)
+	at org.apache.spark.sql.kafka010.consumer.KafkaDataConsumer.fetchRecord(KafkaDataConsumer.scala:502)
+	at org.apache.spark.sql.kafka010.consumer.KafkaDataConsumer.$anonfun$get$1(KafkaDataConsumer.scala:323)
+	at org.apache.spark.util.UninterruptibleThread.runUninterruptibly(UninterruptibleThread.scala:77)
+	at org.apache.spark.sql.kafka010.consumer.KafkaDataConsumer.runUninterruptiblyIfPossible(KafkaDataConsumer.scala:656)
+	at org.apache.spark.sql.kafka010.consumer.KafkaDataConsumer.get(KafkaDataConsumer.scala:299)
+	at org.apache.spark.sql.kafka010.KafkaBatchPartitionReader.next(KafkaBatchPartitionReader.scala:79)
+	at org.apache.spark.sql.execution.datasources.v2.PartitionIterator.hasNext(DataSourceRDD.scala:120)
+	at org.apache.spark.sql.execution.datasources.v2.MetricsIterator.hasNext(DataSourceRDD.scala:158)
+	at org.apache.spark.sql.execution.datasources.v2.DataSourceRDD$$anon$1.$anonfun$hasNext$1(DataSourceRDD.scala:63)
+	at org.apache.spark.sql.execution.datasources.v2.DataSourceRDD$$anon$1.$anonfun$hasNext$1$adapted(DataSourceRDD.scala:63)
+	at scala.Option.exists(Option.scala:376)
+	at org.apache.spark.sql.execution.datasources.v2.DataSourceRDD$$anon$1.hasNext(DataSourceRDD.scala:63)
+	at org.apache.spark.sql.execution.datasources.v2.DataSourceRDD$$anon$1.advanceToNextIter(DataSourceRDD.scala:97)
+	at org.apache.spark.sql.execution.datasources.v2.DataSourceRDD$$anon$1.hasNext(DataSourceRDD.scala:63)
+	at org.apache.spark.InterruptibleIterator.hasNext(InterruptibleIterator.scala:37)
+	at scala.collection.Iterator$$anon$10.hasNext(Iterator.scala:460)
+	at org.apache.spark.sql.catalyst.expressions.GeneratedClass$GeneratedIteratorForCodegenStage1.processNext(Unknown Source)
+	at org.apache.spark.sql.execution.BufferedRowIterator.hasNext(BufferedRowIterator.java:43)
+	at org.apache.spark.sql.execution.WholeStageCodegenEvaluatorFactory$WholeStageCodegenPartitionEvaluator$$anon$1.hasNext(WholeStageCodegenEvaluatorFactory.scala:43)
+	at scala.collection.Iterator$$anon$10.hasNext(Iterator.scala:460)
+	at org.apache.spark.sql.execution.UnsafeExternalRowSorter.sort(UnsafeExternalRowSorter.java:225)
+	at org.apache.spark.sql.execution.SortExec.$anonfun$doExecute$1(SortExec.scala:119)
+	at org.apache.spark.rdd.RDD.$anonfun$mapPartitionsInternal$2(RDD.scala:893)
+	at org.apache.spark.rdd.RDD.$anonfun$mapPartitionsInternal$2$adapted(RDD.scala:893)
+	at org.apache.spark.rdd.MapPartitionsRDD.compute(MapPartitionsRDD.scala:52)
+	at org.apache.spark.rdd.RDD.computeOrReadCheckpoint(RDD.scala:367)
+	at org.apache.spark.rdd.RDD.iterator(RDD.scala:331)
+	at org.apache.spark.scheduler.ResultTask.runTask(ResultTask.scala:93)
+	at org.apache.spark.TaskContext.runTaskWithListeners(TaskContext.scala:166)
+	at org.apache.spark.scheduler.Task.run(Task.scala:141)
+	at org.apache.spark.executor.Executor$TaskRunner.$anonfun$run$4(Executor.scala:620)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally(SparkErrorUtils.scala:64)
+	at org.apache.spark.util.SparkErrorUtils.tryWithSafeFinally$(SparkErrorUtils.scala:61)
+	at org.apache.spark.util.Utils$.tryWithSafeFinally(Utils.scala:94)
+	at org.apache.spark.executor.Executor$TaskRunner.run(Executor.scala:623)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+26/12/04 10:01:40 WARN KafkaDataConsumer: Some data may be lost. Recovering from the earliest offset: 0
+26/12/04 10:01:40 WARN KafkaDataConsumer: 
+The current available offset range is AvailableOffsetRange(0,0).
+ Offset 388 is out of range, and records in [388, 390) will be
+ skipped (GroupId: spark-kafka-source-4cdc8c66-f6f0-4d8c-95e6-0ffe3fc75f29--861769986-executor, TopicPartition: fw_logs-1). 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+        
+26/12/04 10:01:40 WARN HDFSBackedStateStoreProvider: The state for version 1406 doesn't exist in loadedMaps. Reading snapshot file and delta files if needed...Note that this is normal for the first batch of starting query.
+26/12/04 10:01:41 WARN HDFSBackedStateStoreProvider: The state for version 1406 doesn't exist in loadedMaps. Reading snapshot file and delta files if needed...Note that this is normal for the first batch of starting query.
+26/12/04 10:01:41 WARN HDFSBackedStateStoreProvider: The state for version 1406 doesn't exist in loadedMaps. Reading snapshot file and delta files if needed...Note that this is normal for the first batch of starting query.
+26/12/04 10:01:42 WARN HDFSBackedStateStoreProvider: The state for version 1406 doesn't exist in loadedMaps. Reading snapshot file and delta files if needed...Note that this is normal for the first batch of starting query.
+26/12/04 10:01:42 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 10000 milliseconds, but spent 14799 milliseconds
+26/12/04 10:01:43 WARN HDFSBackedStateStoreProvider: The state for version 1237 doesn't exist in loadedMaps. Reading snapshot file and delta files if needed...Note that this is normal for the first batch of starting query.
+26/12/04 10:01:43 WARN HDFSBackedStateStoreProvider: The state for version 1237 doesn't exist in loadedMaps. Reading snapshot file and delta files if needed...Note that this is normal for the first batch of starting query.
+26/12/04 10:01:44 WARN HDFSBackedStateStoreProvider: The state for version 1237 doesn't exist in loadedMaps. Reading snapshot file and delta files if needed...Note that this is normal for the first batch of starting query.
+26/12/04 10:01:45 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 10000 milliseconds, but spent 16082 milliseconds
+26/12/04 10:01:45 WARN HDFSBackedStateStoreProvider: The state for version 1237 doesn't exist in loadedMaps. Reading snapshot file and delta files if needed...Note that this is normal for the first batch of starting query.
+26/12/04 10:01:47 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 10000 milliseconds, but spent 22588 milliseconds
+26/12/04 10:01:47 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 10000 milliseconds, but spent 24716 milliseconds
+26/12/04 10:01:47 WARN AdminClientConfig: These configurations '[key.deserializer, value.deserializer, enable.auto.commit, max.poll.records, auto.offset.reset]' were supplied but are not used yet.
+26/12/04 10:01:47 WARN KafkaOffsetReaderAdmin: Found incorrect offsets in some partitions (partition, previous offset, fetched offset): ArrayBuffer((fw_logs-0,319,0), (netflow-2,100321,0), (fw_logs-2,148,0), (netflow-1,96667,0), (netflow-0,97410,0), (fw_logs-1,390,0))
+26/12/04 10:01:47 WARN KafkaOffsetReaderAdmin: Retrying to fetch latest offsets because of incorrect offsets
+26/12/04 10:01:48 WARN KafkaOffsetReaderAdmin: Found incorrect offsets in some partitions (partition, previous offset, fetched offset): ArrayBuffer((fw_logs-0,319,0), (netflow-2,100321,0), (fw_logs-2,148,0), (netflow-1,96667,0), (netflow-0,97410,0), (fw_logs-1,390,0))
+26/12/04 10:01:48 WARN KafkaOffsetReaderAdmin: Retrying to fetch latest offsets because of incorrect offsets
+26/12/04 10:01:49 WARN ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 10000 milliseconds, but spent 18609 milliseconds
+26/12/04 10:01:50 WARN KafkaOffsetReaderAdmin: Found incorrect offsets in some partitions (partition, previous offset, fetched offset): ArrayBuffer((fw_logs-0,319,0), (netflow-2,100321,0), (fw_logs-2,148,0), (netflow-1,96667,0), (netflow-0,97410,0), (fw_logs-1,390,0))
+26/12/04 10:01:51 WARN KafkaMicroBatchStream: Partition fw_logs-0's offset was changed from 319 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:51 WARN KafkaMicroBatchStream: Partition netflow-2's offset was changed from 100321 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:51 WARN KafkaMicroBatchStream: Partition fw_logs-2's offset was changed from 148 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:51 WARN KafkaMicroBatchStream: Partition netflow-1's offset was changed from 96667 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:51 WARN KafkaMicroBatchStream: Partition netflow-0's offset was changed from 97410 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:51 WARN KafkaMicroBatchStream: Partition fw_logs-1's offset was changed from 390 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:51 WARN KafkaMicroBatchStream: Partition fw_logs-0's offset was changed from 319 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:51 WARN KafkaMicroBatchStream: Partition netflow-2's offset was changed from 100321 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:51 WARN KafkaMicroBatchStream: Partition fw_logs-2's offset was changed from 148 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:51 WARN KafkaMicroBatchStream: Partition netflow-1's offset was changed from 96667 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:51 WARN KafkaMicroBatchStream: Partition netflow-0's offset was changed from 97410 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:51 WARN KafkaMicroBatchStream: Partition fw_logs-1's offset was changed from 390 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:51 WARN KafkaMicroBatchStream: Partition fw_logs-0's offset was changed from 319 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:51 WARN KafkaMicroBatchStream: Partition netflow-2's offset was changed from 100321 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:51 WARN KafkaMicroBatchStream: Partition fw_logs-2's offset was changed from 148 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:51 WARN KafkaMicroBatchStream: Partition netflow-1's offset was changed from 96667 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:51 WARN KafkaMicroBatchStream: Partition netflow-0's offset was changed from 97410 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:51 WARN KafkaMicroBatchStream: Partition fw_logs-1's offset was changed from 390 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:51 WARN KafkaMicroBatchStream: Partition fw_logs-0's offset was changed from 319 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:51 WARN KafkaMicroBatchStream: Partition netflow-2's offset was changed from 100321 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:51 WARN KafkaMicroBatchStream: Partition fw_logs-2's offset was changed from 148 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:51 WARN KafkaMicroBatchStream: Partition netflow-1's offset was changed from 96667 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:51 WARN KafkaMicroBatchStream: Partition netflow-0's offset was changed from 97410 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:51 WARN KafkaMicroBatchStream: Partition fw_logs-1's offset was changed from 390 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:54 WARN KafkaMicroBatchStream: Partition fw_logs-0's offset was changed from 319 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:54 WARN KafkaMicroBatchStream: Partition netflow-2's offset was changed from 100321 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:54 WARN KafkaMicroBatchStream: Partition fw_logs-2's offset was changed from 148 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:54 WARN KafkaMicroBatchStream: Partition netflow-1's offset was changed from 96667 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:54 WARN KafkaMicroBatchStream: Partition netflow-0's offset was changed from 97410 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:54 WARN KafkaMicroBatchStream: Partition fw_logs-1's offset was changed from 390 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:54 WARN KafkaMicroBatchStream: Partition fw_logs-0's offset was changed from 319 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:54 WARN KafkaMicroBatchStream: Partition netflow-2's offset was changed from 100321 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:54 WARN KafkaMicroBatchStream: Partition fw_logs-2's offset was changed from 148 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:54 WARN KafkaMicroBatchStream: Partition netflow-1's offset was changed from 96667 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:54 WARN KafkaMicroBatchStream: Partition netflow-0's offset was changed from 97410 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    
+26/12/04 10:01:54 WARN KafkaMicroBatchStream: Partition fw_logs-1's offset was changed from 390 to 0, some data may have been missed. 
+Some data may have been lost because they are not available in Kafka any more; either the
+ data was aged out by Kafka or the topic may have been deleted before all the data in the
+ topic was processed. If you want your streaming query to fail on such cases, set the source
+ option "failOnDataLoss" to "true".
+    

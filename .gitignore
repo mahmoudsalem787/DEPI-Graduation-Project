@@ -1,0 +1,44 @@
+# الداتا (حوالي 1.1 GB، ما ترفعوهاش)
+data/*
+!data/README.md
+*.csv
+*.parquet
+
+# أسرار
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv*/
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+# مخرجات Spark وDelta والـ lake المحلي
+spark-warehouse/
+metastore_db/
+checkpoints/
+lake/
+output/
+derby.log
+
+# ML
+*.pkl
+ml/artifacts/
+
+# dbt / airflow
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+airflow/logs/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store

@@ -1,0 +1,42 @@
+services:
+  # Opt-in TLS entry point for Grafana. The profile keeps the dev stack unchanged.
+  grafana:
+    environment:
+      GF_SERVER_ROOT_URL: ${GRAFANA_EXTERNAL_URL:-https://localhost:8443/}
+      GF_SERVER_DOMAIN: ${GRAFANA_DOMAIN:-localhost}
+      GF_SERVER_ENFORCE_DOMAIN: "true"
+      GF_SECURITY_COOKIE_SECURE: "true"
+      GF_AUTH_ANONYMOUS_ENABLED: "false"
+
+  grafana-proxy:
+    image: caddy:2.11.9-alpine
+    container_name: netobs-grafana-proxy
+    profiles: ["https"]
+    restart: unless-stopped
+    depends_on:
+      grafana:
+        condition: service_started
+    ports:
+      - "${GRAFANA_HTTP_BIND_IP:-127.0.0.1}:${GRAFANA_HTTP_PORT:-8081}:${CADDY_HTTP_PORT:-8081}"
+      - "${GRAFANA_HTTPS_BIND_IP:-127.0.0.1}:${GRAFANA_HTTPS_PORT:-8443}:${CADDY_HTTPS_PORT:-8443}"
+    environment:
+      GRAFANA_DOMAIN: ${GRAFANA_DOMAIN:-localhost}
+      GRAFANA_REDIRECT_BASE_URL: ${GRAFANA_REDIRECT_BASE_URL:-https://localhost:8443}
+      CADDY_HTTP_PORT: ${CADDY_HTTP_PORT:-8081}
+      CADDY_HTTPS_PORT: ${CADDY_HTTPS_PORT:-8443}
+    volumes:
+      - ./deploy/caddy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - grafana_https_data:/data
+      - grafana_https_config:/config
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop: [ALL]
+    cap_add: [NET_BIND_SERVICE]
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 256m
+
+volumes:
+  grafana_https_data:
+  grafana_https_config:

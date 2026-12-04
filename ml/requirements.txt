@@ -1,0 +1,6 @@
+xgboost>=2.0
+scikit-learn>=1.4
+pandas>=2.1
+pyarrow
+numpy
+tabulate

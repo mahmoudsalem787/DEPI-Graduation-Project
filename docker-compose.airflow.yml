@@ -1,0 +1,24 @@
+# اختياري: شغّله فقط لما الباقي يشتغل.
+# docker compose -f docker-compose.yml -f docker-compose.airflow.yml up -d airflow
+services:
+  airflow:
+    image: apache/airflow:2.10.2
+    container_name: airflow
+    depends_on:
+      - clickhouse
+    ports:
+      - "127.0.0.1:8080:8080"
+    environment:
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      CLICKHOUSE_HOST: clickhouse
+      CLICKHOUSE_USER: ${CLICKHOUSE_USER:?Set CLICKHOUSE_USER in .env}
+      CLICKHOUSE_PASSWORD: ${CLICKHOUSE_PASSWORD:?Set a strong CLICKHOUSE_PASSWORD in .env}
+    # dbt في virtualenv منفصل عشان ميتعارضش مع مكتبات Airflow
+    command: >
+      bash -c "python -m venv /opt/airflow/dbt_venv &&
+      /opt/airflow/dbt_venv/bin/pip install -q -r /opt/airflow/dbt/requirements.txt &&
+      airflow standalone"
+    volumes:
+      - ./airflow/dags:/opt/airflow/dags
+      - ./dbt:/opt/airflow/dbt
+    mem_limit: 1536m

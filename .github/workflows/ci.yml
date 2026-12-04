@@ -1,0 +1,30 @@
+name: ci
+on:
+  push:
+  pull_request:
+jobs:
+  lint-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - run: pip install ruff pytest pandas numpy python-dotenv pyspark==3.5.1
+      - run: pip install -r dbt/requirements.txt
+      - run: ruff check .
+      - run: pytest -q
+      - run: python -m compileall -q airflow/dags
+      - run: dbt parse --project-dir dbt --profiles-dir dbt
+        env:
+          CLICKHOUSE_PASSWORD: ci-only-clickhouse-password
+      - run: docker compose config -q
+        env:
+          CLICKHOUSE_USER: ci_netobs
+          CLICKHOUSE_PASSWORD: ci-only-clickhouse-password
+          CLICKHOUSE_GRAFANA_PASSWORD: ci-only-grafana-reader-password
+          GRAFANA_PASSWORD: ci-only-grafana-admin-password

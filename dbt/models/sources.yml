@@ -1,0 +1,30 @@
+version: 2
+sources:
+  - name: netobs
+    schema: netobs
+    tables:
+      - name: silver_events
+        columns:
+          - name: event_time
+            tests: [not_null]
+          - name: src_ip
+            tests: [not_null]
+          - name: source_type
+            tests:
+              - accepted_values:
+                  arguments:
+                    values: ['netflow', 'fw_logs']
+          - name: action
+            tests:
+              - accepted_values:
+                  arguments:
+                    values: ['allow', 'deny']
+      - name: alerts
+        columns:
+          - name: rule
+            tests: [not_null]
+          - name: severity
+            tests:
+              - accepted_values:
+                  arguments:
+                    values: ['low', 'medium', 'high', 'critical']

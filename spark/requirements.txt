@@ -1,0 +1,5 @@
+pyspark==3.5.1
+delta-spark==3.2.0
+python-dotenv
+azure-identity
+azure-keyvault-secrets

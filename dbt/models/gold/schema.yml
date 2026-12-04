@@ -1,0 +1,24 @@
+version: 2
+models:
+  - name: gold_top_talkers
+    columns:
+      - name: src_ip
+        tests: [not_null]
+      - name: total_bytes
+        tests: [not_null]
+  - name: gold_bandwidth_minute
+    columns:
+      - name: minute
+        tests: [not_null]
+  - name: gold_blocked_traffic
+    columns:
+      - name: src_ip
+        tests: [not_null]
+  - name: gold_vpn_activity
+    columns:
+      - name: user
+        tests: [not_null]
+  - name: gold_alert_summary
+    columns:
+      - name: rule
+        tests: [not_null]
