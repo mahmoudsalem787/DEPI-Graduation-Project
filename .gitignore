@@ -42,3 +42,4 @@ airflow/logs/
 .idea/
 .vscode/
 .DS_Store
+logs/

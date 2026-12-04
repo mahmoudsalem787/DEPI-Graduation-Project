@@ -1,4 +1,0 @@
-.............                                                            [100%]
-13 passed in 14.79s
-'taskkill' is not recognized as an internal or external command,
-operable program or batch file.
